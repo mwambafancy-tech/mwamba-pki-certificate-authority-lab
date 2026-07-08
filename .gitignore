@@ -1,0 +1,9 @@
+certs/*
+csr/*
+issued/*
+private/*
+!certs/.gitkeep
+!csr/.gitkeep
+!issued/.gitkeep
+!private/.gitkeep
+*.srl
